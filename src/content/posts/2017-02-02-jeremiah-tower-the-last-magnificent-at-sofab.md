@@ -1,0 +1,10 @@
+---
+title: "Jeremiah Tower: The Last Magnificent at SoFab"
+description: ""
+pubDate: "2017-02-02"
+author: "iHeartnola"
+category: "Uncategorized"
+tags: []
+featured: false
+---
+![589947276](https://substack-post-media.s3.amazonaws.com/public/images/5e038290-802b-499e-a445-ea9a066edfac_1024x576.jpeg)Click here to view the trailer → [JEREMIAH TOWER: THE LAST MAGNIFICENT — Trailer](https://vimeo.com/181403743) from [Mill Valley Film Festival](https://vimeo.com/millvalleyfilmfestival) on [Vimeo](https://vimeo.com). I couldn’t be more excited about a movie coming to New Orleans. Last week I received an email about the showing of Jeremiah Tower “The Last Magnificent” next week and I’ve telling everyone, including complete strangers about the showing. Jeremiah was one of the pioneering celebrity chefs in the 1980’s and like so many chefs quickly rose to insane fame. Unlike a lot of chefs from that era that went on to become global household names, Jeremiah disappeared into the eather. Somewhat languishing in the realm of the forgotten, Tower has been brought back to the minds of all of us with this Anthony Bourdain produced documentary showing next week at [Peoples Health New Orleans Jazz Market (1436 Oretha Castle Haley Boulevard)](http://phnojm.org), and thankfully/thoughtfully brought to the us all by **[SoFab (The Southern Food & Beverage Museum).](https://natfab.org/southern-food-and-beverage/)** **[— > Click here to purchase tickets.](https://natfab.org/events/2017/1/3/jeremiah-tower-the-last-magnificent)** --- [Jeremiah Tower: The Last Magnificent at SoFab](https://medium.com/iheartnola/jeremiah-tower-the-last-magnificent-at-sofab-19814329a797) was originally published in [iHeartnola](https://medium.com/iheartnola) on Medium, where people are continuing the conversation by highlighting and responding to this story.

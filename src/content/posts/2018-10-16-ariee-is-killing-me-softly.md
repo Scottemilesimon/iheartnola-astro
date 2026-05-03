@@ -1,0 +1,10 @@
+---
+title: "Ariee is Killing Me Softly"
+description: "New Orleans based R&amp;B star Ariee is killing me softly with her new EP 8. So thrilled to have met up and get to know Ariee over coffee and a rainstorm."
+pubDate: "2018-10-16"
+author: "iHeartnola"
+category: "Uncategorized"
+tags: []
+featured: false
+---
+New Orleans based R&B star Ariee is killing me softly with her new EP 8. So thrilled to have met up and get to know Ariee over coffee and a rainstorm. ![](blob:https://www.iheartnola.com/9f4b4f47-cba2-44da-82eb-27d66a2c872f)New Orleans based R&B star **[Ariee](https://www.arieemusic.com)** has just released her latest EP titled “8”. The 5 track EP is equally packed with modern slow jams and as well as her signature bangers like “Killing Me” which was the first release off the EP. ## **[CLICK HERE TO CHECK OUT HER NEW EP “8”](https://itunes.apple.com/us/album/8-ep/1403220208)** A few weeks ago we met up for some coffee, chat, and quick photoshoot in the middle of our typical New Orleans summer monsoons. I was so thrilled to meet Ariee and chat about her journey and her what’s coming up in the future. Currently, Ariee is killing it while on tour with **[High School Nation](http://www.highschoolnation.com)**. New Orleans based R&B star **[Ariee](https://www.arieemusic.com)** has just released her latest EP titled “8”. The 5 track EP is equally packed with modern slow jams and as well as her signature bangers like “Killing Me” which was the first release off the EP. ## **[CLICK HERE TO CHECK OUT HER NEW EP “8”](https://itunes.apple.com/us/album/8-ep/1403220208)** A few weeks ago we met up for some coffee, chat, and quick photoshoot in the middle of our typical New Orleans summer monsoons. I was so thrilled to meet Ariee and chat about her journey and her what’s coming up in the future. Currently, Ariee is killing it while on tour with **[High School Nation](http://www.highschoolnation.com)**.

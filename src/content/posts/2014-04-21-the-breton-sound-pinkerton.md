@@ -1,0 +1,10 @@
+---
+title: "The Breton Sound + Pinkerton"
+description: "Released in 1996, Weezer''s Pinkerton is considered by many to be the most underrated sophomore records of all time. Just to put 1996 in perspective, the god-forsaken turd of a song, 'Macarena' was th..."
+pubDate: "2014-04-21"
+author: "iHeartnola"
+category: "Uncategorized"
+tags: []
+featured: false
+---
+Released in 1996, Weezer's Pinkerton is considered by many to be the most underrated sophomore records of all time. Just to put 1996 in perspective, the god-forsaken turd of a song, "Macarena" was the biggest hit of the year. Even though it seemed like Released in 1996, Weezer's Pinkerton is considered by many to be the most underrated sophomore records of all time. Just to put 1996 in perspective, the god-forsaken turd of a song, "Macarena" was the biggest hit of the year. Even though it seemed like the 90's were all about grunge, in 1996, Pearl Jam's "I Got Id" finished at No. 96 on the Billboard 100. Ironically. ![](https://substack-post-media.s3.amazonaws.com/public/images/a87e5d98-cb1f-4e34-9be6-cdf5b16a435f_550x550.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/e0948d1c-3dbb-4d92-8601-0674ff11d4fa_550x413.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/f1c6b930-dffa-4586-91e6-d2edb0d2dba0_550x759.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/aba1a298-fa5b-4d20-83ca-ac38b8ea4e58_1024x768.jpeg)--- > Over this past Easter weekend, our pals **[The Breton Sound](http://thebretonsound.com/)**, rolled out the red carpet at **[Gasa Gasa](http://www.gasagasa.com/)** (4920 Freret St, New Orleans, LA 70115) and melted our faces with their pristine rendering of one of our favorite records, Weezer's "Pinkerton". "Getchoo" is still in my head and their awesome rendition of "El Scorcho" is always on point. Check a few pics we captured below. P.S., sorry John B. for not getting you in any of the pics!

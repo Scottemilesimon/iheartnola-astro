@@ -1,0 +1,83 @@
+---
+import "../styles/cards.css";
+
+interface Props {
+    title: string;
+    description?: string;
+    image?: string;
+}
+
+const {
+    title,
+    description = "Celebrating the culture, food, music, and soul of New Orleans.",
+    image,
+} = Astro.props;
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <meta name="generator" content={Astro.generator} />
+        <title>{title} | iHeart NOLA</title>
+        <meta name="description" content={description} />
+        <link rel="canonical" href={canonicalURL} />
+        {image && <meta property="og:image" content={image} />}
+        <meta property="og:title" content={`${title} | iHeart NOLA`} />
+        <meta property="og:description" content={description} />
+        <meta property="og:type" content="website" />
+        <meta name="twitter:card" content="summary_large_image" />
+    </head>
+    <body>
+        <a href="#main" class="skip-link">Skip to main content</a>
+        <header class="site-header">
+            <div class="header-inner">
+                <a href="/" class="site-logo" aria-label="iHeart NOLA Home">
+                    <span class="logo-fleur">⚜</span>
+                    <span class="logo-text">iHeart<strong>NOLA</strong></span>
+                </a>
+                <nav
+                    class="site-nav"
+                    id="site-nav"
+                    aria-label="Main navigation"
+                >
+                    <a href="/">Home</a>
+                    <a href="/blog">Blog</a>
+                    <a href="/categories">Categories</a>
+                    <a href="/tags">Tags</a>
+                    <a href="/about">About</a>
+                </nav>
+            </div>
+        </header>
+
+        <main id="main">
+            <slot />
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <span class="logo-fleur">⚜</span>
+                    <span class="logo-text">iHeart<strong>NOLA</strong></span>
+                    <p>
+                        Celebrating the culture, food, music, and soul of New
+                        Orleans — one story at a time.
+                    </p>
+                </div>
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="/blog">Blog</a>
+                    <a href="/categories">Categories</a>
+                    <a href="/tags">Tags</a>
+                    <a href="/about">About</a>
+                </nav>
+                <p class="footer-copy">
+                    © {new Date().getFullYear()} iHeart NOLA · Made with ❤ in New
+                    Orleans
+                </p>
+            </div>
+        </footer>
+    </body>
+</html>

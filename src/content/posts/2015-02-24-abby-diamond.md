@@ -1,0 +1,10 @@
+---
+title: "Abby Diamond"
+description: "I''m pretty sure the first time I heard Abby Diamond&nbsp;sing was from a late night Facebook session. Of course, if I remember correctly."
+pubDate: "2015-02-24"
+author: "iHeartnola"
+category: "Uncategorized"
+tags: []
+featured: false
+---
+I'm pretty sure the first time I heard [Abby Diamond](http://www.abbydiamondmusic.com) sing was from a late night Facebook session. Of course, if I remember correctly. I'm pretty sure the first time I heard **[Abby Diamond](http://www.abbydiamondmusic.com)** sing was from a late night Facebook session. Of course, if I remember correctly. > At the time, I was listening to one of those Spotify mixes that had serendipitously ended right as I scrolled to one of her most recent live videos in my FB feed. "Love to Watch You Leave" was the track and instantaneously distracted by the wavy-spacey intro, and her sultry vocals. I was taken back with the whole song. Of course, after hearing that, I needed more. > > I took a few trips through most of her Youtube videos, and even though her stellar cover of "Feel Like Making Love to You" was on point, I kept her original "Love to Watch You Leave" on straight repeat. I was fortunate enough to sit down and chat with Abby a few months ago, walk around Maple St. to snap a few photos, and talk about music and life. I found her to be just as enigmatic in person. **Here are a few of my favorite videos from Abby:** **Love to Watch You Leave (Official Video)** **Froyo Ma - I Live All Alone (Abby Diamond's Figure Remix) \[Official Music Video\]** **Feel Like Makin' Love (Cover)** If songs like "I Live All Alone" and "Love to Watch You Leave" are any indication of the future, I feel like the Abby's yellow brick road to fame is as far as she wants to take it. Below is a list of shows she has coming up in the near future. Leave Netflix alone and get out and catch one of her shows.

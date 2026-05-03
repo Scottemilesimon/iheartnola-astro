@@ -1,0 +1,10 @@
+---
+title: "Prytania Hall Coffee"
+description: "The Prytania Street / Touro neighborhood finally gets a legit coffee shop, the newly opened Prytania Hall Coffee shop.&nbsp;"
+pubDate: "2016-03-01"
+author: "iHeartnola"
+category: "Uncategorized"
+tags: []
+featured: false
+---
+The Prytania Street / Touro neighborhood finally gets a legit coffee shop, the newly opened Prytania Hall Coffee shop. Early last week I was out and about shooting around Prytania and St. Charles Ave. My normal intake of coffee runs along the same schedule as a newborn child...every few hours or so. I got a late start and found myself fiending for some iced coffee, and then I recalled seeing a few images of the brand new ***[Prytania Hall Coffee](https://www.facebook.com/Prytania-Hall-Coffee-164537490582098/info/?tab=overview) (3445 Prytania St, Ste B)*** on Instagram. Located between St. Charles + Delachaise and Prytania Ave., this european inspired cafe was just what I needed. It's an opulent and perfectly petite coffee outpost that offers iced coffee, espresso drinks, and super fresh baked goods. The one of my favorite features of the shop is the outside cafe style seating begging you to slow down, have a seat and enjoy the day. ![](https://substack-post-media.s3.amazonaws.com/public/images/befbedd1-4f01-44b0-88a2-32599dce6331_1300x1733.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/43572d98-a0ec-4b2e-b21a-fa5541798040_1300x1733.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/9e46464c-eecd-4533-a9a9-308b8fd36309_1300x1719.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/069cb38b-33ae-4f53-b603-a68d736e5b78_1300x1733.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/ce4a49b7-78d7-4d43-95b1-1d9e304e8191_1300x1300.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/361bdbc7-c9e1-4412-84b0-36f8121e67d6_1300x1300.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/473f4110-3007-45d0-a8f4-a775cb0c9717_1300x867.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/5b276077-f0cb-4d7d-9b5b-57a84df74829_1300x893.jpeg)

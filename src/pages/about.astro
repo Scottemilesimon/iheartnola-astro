@@ -1,0 +1,106 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const allPosts = await getCollection('posts', ({ data }) => !data.draft);
+const totalPosts = allPosts.length;
+const categories = new Set(allPosts.map(p => p.data.category)).size;
+const tags = new Set(allPosts.flatMap(p => p.data.tags)).size;
+---
+
+<BaseLayout title="About" description="About iHeart NOLA — dispatches from New Orleans">
+  <section class="page-hero page-hero--about">
+    <div class="page-hero-inner">
+      <p class="page-eyebrow">The Story</p>
+      <h1>About iHeart NOLA</h1>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <div class="about-container">
+      <div class="about-content">
+        <div class="about-fleur" aria-hidden="true">⚜</div>
+        <h2>A Love Letter to the Crescent City</h2>
+        <p class="lead">
+          iHeart NOLA is a publication born from a simple conviction: New Orleans is one of the most extraordinary cities in the world, and it deserves to be written about the way it actually lives — with passion, honesty, specificity, and joy.
+        </p>
+        <p>
+          This isn't a travel guide (though visitors will find it useful). It's not a lifestyle magazine. It's dispatches from a city that has survived everything — the flooding, the corruption, the neglect, the storms — and still manages to produce more culture per square mile than anywhere else in America.
+        </p>
+        <p>
+          We write about the food because the food here is genuinely transcendent and deserves serious attention. We write about the music because New Orleans invented jazz and blues and second-line funk and bounce, and those traditions are still living and evolving on its streets. We write about the neighborhoods because they are the units of identity here — more than any other American city, where you're from in New Orleans tells the whole story of who you are.
+        </p>
+        <p>
+          We write about Mardi Gras and Jazz Fest and the Saints not as entertainment features but as cultural events that carry the weight of the city's history and self-understanding. We write about the heat and the flooding and the infrastructure challenges because honesty about difficulty is part of loving a place truly.
+        </p>
+        <p>
+          Most of all, we write because New Orleans is a city that transforms people. You arrive for a weekend and something inside you recalibrates. You come for the food and you leave with a new understanding of what community means. You wander into a second line and realize you've never danced like that in your life. The city gets into you.
+        </p>
+        <p>
+          iHeart NOLA is our attempt to communicate that transformation — to give you the stories and context that help you understand why this city is what it is, why it persists, and why we love it.
+        </p>
+
+        <blockquote class="about-quote">
+          <p>"New Orleans is one of the two most unique cities in America. New York has its own character, and New Orleans has its own character. The rest of them are just cities."</p>
+          <cite>— Tennessee Williams</cite>
+        </blockquote>
+
+        <h3>What We Cover</h3>
+        <ul class="about-topics">
+          <li><strong>Food & Drink</strong> — Gumbo, po-boys, coffee, cocktails, and everything that makes New Orleans one of the great food cities of the world.</li>
+          <li><strong>Music</strong> — Jazz, blues, brass bands, second lines, Frenchmen Street, and the living traditions that make New Orleans the birthplace of American music.</li>
+          <li><strong>Culture</strong> — Mardi Gras, Jazz Fest, Mardi Gras Indians, second lines, and the ceremonies that structure New Orleans life.</li>
+          <li><strong>Neighborhoods</strong> — Tremé, the Marigny, the Garden District, Bywater, Uptown, Mid-City — each a distinct world.</li>
+          <li><strong>Living Here</strong> — The honest truth about daily life in New Orleans — its challenges, its joys, and its distinctive pace.</li>
+          <li><strong>Outdoors</strong> — City Park, Audubon, the lakefront, the bayous, and how New Orleanians relate to the natural world.</li>
+        </ul>
+
+        <h3>Get In Touch</h3>
+        <p>
+          Have a tip? A neighborhood story? A restaurant we absolutely must cover? We'd love to hear from you.
+          Find us on social media or reach out directly — we read everything.
+        </p>
+        <p>
+          <a href="mailto:hello@iheartnola.com" class="btn btn-primary">hello@iheartnola.com</a>
+        </p>
+      </div>
+
+      <aside class="about-sidebar">
+        <div class="about-stats">
+          <div class="about-stat">
+            <span class="about-stat-number">{totalPosts}</span>
+            <span class="about-stat-label">Stories published</span>
+          </div>
+          <div class="about-stat">
+            <span class="about-stat-number">{categories}</span>
+            <span class="about-stat-label">Categories</span>
+          </div>
+          <div class="about-stat">
+            <span class="about-stat-number">{tags}</span>
+            <span class="about-stat-label">Tags</span>
+          </div>
+        </div>
+
+        <div class="about-card">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/blog">All Posts</a></li>
+            <li><a href="/categories">Browse Categories</a></li>
+            <li><a href="/tags">Browse Tags</a></li>
+          </ul>
+        </div>
+
+        <div class="about-card">
+          <h4>Top Categories</h4>
+          <ul>
+            <li><a href="/categories/food-drink">Food & Drink</a></li>
+            <li><a href="/categories/culture">Culture</a></li>
+            <li><a href="/categories/music">Music</a></li>
+            <li><a href="/categories/neighborhoods">Neighborhoods</a></li>
+            <li><a href="/categories/living-here">Living Here</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>

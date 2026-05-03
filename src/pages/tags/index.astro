@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const allPosts = await getCollection('posts', ({ data }) => !data.draft);
+
+const tagMap: Record<string, number> = {};
+for (const post of allPosts) {
+  for (const tag of post.data.tags) {
+    tagMap[tag] = (tagMap[tag] || 0) + 1;
+  }
+}
+
+const sortedTags = Object.entries(tagMap).sort(([, a], [, b]) => b - a);
+const maxCount = Math.max(...Object.values(tagMap));
+---
+
+<BaseLayout title="Tags" description="Browse all tags on iHeart NOLA">
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <p class="page-eyebrow">Browse</p>
+      <h1>Tags</h1>
+      <p>Every topic, every flavor of New Orleans story.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-container">
+      <div class="tags-cloud">
+        {sortedTags.map(([tag, count]) => {
+          const weight = count / maxCount;
+          const size = weight > 0.8 ? 'xl' : weight > 0.5 ? 'lg' : weight > 0.3 ? 'md' : 'sm';
+          return (
+            <a href={`/tags/${tag}`} class={`tag-cloud-item tag-cloud-item--${size}`}>
+              #{tag}
+              <span class="tag-cloud-count">{count}</span>
+            </a>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

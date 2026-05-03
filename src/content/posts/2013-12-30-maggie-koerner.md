@@ -1,0 +1,10 @@
+---
+title: "Maggie Koerner"
+description: "For our last and final feature of the 2013 calendar year, we wanted to highlight someone who we’re sure will have even more of a breakout year in 2014.&nbsp;Maggie Koerner&nbsp;has recently dropped a ..."
+pubDate: "2013-12-30"
+author: "iHeartnola"
+category: "Uncategorized"
+tags: []
+featured: false
+---
+For our last and final feature of the 2013 calendar year, we wanted to highlight someone who we’re sure will have even more of a breakout year in 2014. [Maggie Koerner](http://www.maggiekoerner.com/) has recently dropped a tour-d For our last and final feature of the 2013 calendar year, we wanted to highlight someone who we’re sure will have even more of a breakout year in 2014. **[Maggie Koerner](http://www.maggiekoerner.com/)** has recently dropped a tour-de-force and powerful new LP titled "Neutral Ground" as well as becoming the full billed featured artist with Nola supergroup Galactic. ![](https://substack-post-media.s3.amazonaws.com/public/images/f99655da-1840-49ed-87a7-095ff4cbc017_720x960.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/39c3db1d-ecdf-4492-b0d8-0d725e88f390_720x1009.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/54773f48-7cbf-4ec1-8bd2-658be0fbc782_720x960.jpeg)--- > I've listened to Maggie's "Neutral Ground" at least a dozen times, and I continue to be surprised. Each track strives on it's own, all the while telling a cohesive story. It's hard to get out of the car and go about the day when songs like "Lee Malone", "The Prophecy", and "Tress in a line" cue up. Those are certainly the standouts among the lot and continue to resonate. Maggie will be shaken' it up on tour with Galactic for the next three months, and tickets are still available for their New Year's Eve show at Tipitina's this Tues. > **Check out Maggie's video from the title track "Neutral Ground" below.**

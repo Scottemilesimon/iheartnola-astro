@@ -1,0 +1,10 @@
+---
+title: "That one thing : Katherine Rowan"
+description: "Since the beginning of this year, I''ve been following the super talented Katherine Rowan (@katherine_rowan) on Instagram,"
+pubDate: "2017-06-29"
+author: "iHeartnola"
+category: "Uncategorized"
+tags: []
+featured: false
+---
+Since the beginning of this year, I've been following the super talented [Katherine Rowan (@katherine\_rowan)](https://www.instagram.com/katherine_rowan/) on Instagram, Since the beginning of this year, I've been following the super talented [Katherine Rowan (@katherine\_rowan)](https://www.instagram.com/katherine_rowan/) on Instagram, and have been extremely impressed with her point of a view as well as her focus on the culture and beauty of New Orleans. Her second line work shows the joy and excitement of one of the most treasured events in our history. Great emotion and character is shown in here work. I spent some time walking around one my favorite parts of the city with Katherine, and getting to know her and her approach. I was thrilled to have met her and talk about her love for the city. Even though she's originally from Maryland, her work reflects the affection of a native. Below you'll find her answer to our favorite question "What's that one thing you love about New Orleans" as well as my favorite images from Katherine's feed. Enjoy... > "The one thing I love the most about New Orleans is the color. New Orleans overflows with color. Colorful shotgun houses, colorful street art, colorful personalities. Nothing about life here is dull. In every neighborhood and on every street there's something beautiful to be seen." https://www.instagram.com/p/BP0mHM9D-fI/ --- https://www.instagram.com/p/BTR85bdAVSp/ --- https://www.instagram.com/p/BT\_\_A7PAI7n/ --- https://www.instagram.com/p/BUXSojAg6VR/ --- https://www.instagram.com/p/BVlKMe5g3in/ --- https://www.instagram.com/p/BV2i1ZkAm20/ --- https://www.instagram.com/p/BV0AeWYgnLj/

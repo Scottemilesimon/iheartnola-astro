@@ -1,0 +1,10 @@
+---
+title: "L. Kasimu Harris"
+description: "The word 'hustler' has been defined in many ways of the years, and at times can have less than honorable connotations. The latter would certainly not be the way to describe Southern renaissance man <a..."
+pubDate: "2014-07-16"
+author: "iHeartnola"
+category: "Uncategorized"
+tags: []
+featured: false
+---
+The word "hustler" has been defined in many ways of the years, and at times can have less than honorable connotations. The latter would certainly not be the way to describe Southern renaissance man [](The word >)[L. Kasimu Harris](http://www.lkasimuharris.com/). Writer, photographer, and style blogger are just three of the occupations in which Kasimu has in his wheelhouse. I first learned about Kasimu through his Oxford American style column **["Parish Chic"](http://www.oxfordamerican.org/articles/authors/l-kasimu-harris/articles/)**. Since his first post, Kasimu's work has been featured in The Times-Picayune, Southern Living, as well as in the Wallpaper City Guide: New Orleans. ![](https://substack-post-media.s3.amazonaws.com/public/images/9ce7f16d-d3c6-427e-99a0-c43ff234015d_1024x576.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/2b72d9d6-9ae7-4512-afac-f101b7152abb_550x550.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/57a1e86d-8b03-4ded-a632-07298a23b4de_550x550.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/2f964f7d-3328-409a-b072-67eda10c8349_550x309.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/223e1caa-bcb7-44bf-b589-08ab358aa261_550x309.jpeg)--- > Kasimu's work is not only in words but in photographs as well. He's lent his iconic second line photo for use in the opening titles of a little show called "Treme", produced his first solo exhibition titled "Dreams Do Come True", and has been dubbed “The Bill Cunningham of the Crescent City”. With all that in the rearview, Kasimu remains humble and continues to hustle. I had such a good time getting to know Kasimu, and getting him in front of the lens, for a change.

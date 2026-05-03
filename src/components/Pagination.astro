@@ -1,0 +1,57 @@
+---
+interface Props {
+  currentPage: number;
+  totalPages: number;
+  basePath: string;
+}
+const { currentPage, totalPages, basePath } = Astro.props;
+
+const prev = currentPage > 1 ? `${basePath}/${currentPage - 1}` : null;
+const next = currentPage < totalPages ? `${basePath}/${currentPage + 1}` : null;
+
+// Show pages: first, last, current, and neighbors
+const range = new Set<number>();
+range.add(1);
+range.add(totalPages);
+range.add(currentPage);
+if (currentPage > 1) range.add(currentPage - 1);
+if (currentPage < totalPages) range.add(currentPage + 1);
+const pages = [...range].sort((a, b) => a - b);
+---
+
+{totalPages > 1 && (
+  <nav class="pagination" aria-label="Pagination">
+    {prev ? (
+      <a href={prev} class="pagination-btn pagination-prev" aria-label="Previous page">
+        ← Prev
+      </a>
+    ) : (
+      <span class="pagination-btn pagination-prev disabled" aria-disabled="true">← Prev</span>
+    )}
+
+    <div class="pagination-pages">
+      {pages.map((page, i) => {
+        const prevPage = pages[i - 1];
+        const showEllipsis = prevPage !== undefined && page - prevPage > 1;
+        return (
+          <>
+            {showEllipsis && <span class="pagination-ellipsis">…</span>}
+            {page === currentPage ? (
+              <span class="pagination-page is-current" aria-current="page">{page}</span>
+            ) : (
+              <a href={`${basePath}/${page}`} class="pagination-page">{page}</a>
+            )}
+          </>
+        );
+      })}
+    </div>
+
+    {next ? (
+      <a href={next} class="pagination-btn pagination-next" aria-label="Next page">
+        Next →
+      </a>
+    ) : (
+      <span class="pagination-btn pagination-next disabled" aria-disabled="true">Next →</span>
+    )}
+  </nav>
+)}

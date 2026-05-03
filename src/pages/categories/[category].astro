@@ -1,0 +1,61 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostCard from '../../components/PostCard.astro';
+import Pagination from '../../components/Pagination.astro';
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const allPosts = await getCollection('posts', ({ data }) => !data.draft);
+
+  const PAGE_SIZE = 6;
+
+  // Collect unique categories
+  const categoryMap: Record<string, typeof allPosts> = {};
+  for (const post of allPosts) {
+    const slug = post.data.category.toLowerCase().replace(/\s+/g, '-').replace(/[&]/g, 'and');
+    if (!categoryMap[slug]) categoryMap[slug] = [];
+    categoryMap[slug].push(post);
+  }
+
+  const paths: any[] = [];
+  for (const [slug, posts] of Object.entries(categoryMap)) {
+    const sorted = posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+    const totalPages = Math.ceil(sorted.length / PAGE_SIZE);
+    for (let i = 0; i < totalPages; i++) {
+      paths.push({
+        params: { category: slug },
+        props: {
+          category: posts[0].data.category,
+          posts: sorted.slice(i * PAGE_SIZE, (i + 1) * PAGE_SIZE),
+          currentPage: i + 1,
+          totalPages,
+          slug,
+        },
+      });
+      // Only first page at slug; extra pages would need [category]/[page] route
+    }
+  }
+  return paths;
+}
+
+const { category, posts, currentPage, totalPages, slug } = Astro.props;
+---
+
+<BaseLayout title={`${category} — Category`} description={`Posts in the ${category} category on iHeart NOLA`}>
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <a href="/categories" class="page-eyebrow">← Categories</a>
+      <h1>{category}</h1>
+      <p>{posts.length} {posts.length === 1 ? 'post' : 'posts'} in this category</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-container">
+      <div class="posts-grid">
+        {posts.map(post => <PostCard post={post} />)}
+      </div>
+      <Pagination currentPage={currentPage} totalPages={totalPages} basePath={`/categories/${slug}`} />
+    </div>
+  </section>
+</BaseLayout>

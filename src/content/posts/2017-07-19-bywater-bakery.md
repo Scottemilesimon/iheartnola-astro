@@ -1,0 +1,10 @@
+---
+title: "Bywater Bakery"
+description: "I''m not sure why, but I haven''t been in and around the Bywater in a few months. So weird since it''s absolutely one of my favorite neighborhoods for all things food, music, and of course the photogr..."
+pubDate: "2017-07-19"
+author: "iHeartnola"
+category: "Uncategorized"
+tags: []
+featured: false
+---
+I'm not sure why, but I haven't been in and around the Bywater in a few months. So weird since it's absolutely one of my favorite neighborhoods for all things food, music, and of course the photographic opportunities. Wit I'm not sure why, but I haven't been in and around the Bywater in a few months. So weird since it's absolutely one of my favorite neighborhoods for all things food, music, and of course the photographic opportunities. With that said, I've been seeing a ton of great images rolling through my feed for **[The Bywater Bakery](https://www.bywaterbakery.com/)** and I stopped in recently to check it out. Located next door to the Bywater Art Lofts on Dauphine, The Bywater Bakery has some super cool and innovative offerings for breakfast/lunch and of course the all important brunch. Coffee is done well and they offer all the crowd favorites. The innovation I spoke about is where they shine. Some of the really cool stuff includes, breakfast "go cups", ya-ka-mein (brothy and super flavorful soup) , and the super cool and overflowing "mason jar salads". Everything is baked and prepared in-house, including their one of a kind "unicorn poop" which totally looks magical! I can't to go back and try everything. Check out my favorite Instagram snaps from the bakery below... https://www.instagram.com/p/BWiFu1FBnqz/ https://www.instagram.com/p/BWiFkqDBW\_y/ https://www.instagram.com/p/BWnMDvjBEdk/ https://www.instagram.com/p/BWh37FdBT0k/ https://www.instagram.com/p/BWagFTaBGFq/ https://www.instagram.com/p/BWX0ZDGhklM/ https://www.instagram.com/p/BWNVFH2hpQK/ https://www.instagram.com/p/BWFufFwBOkV/

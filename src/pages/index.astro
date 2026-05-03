@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
+import { getCollection } from 'astro:content';
+
+const allPosts = await getCollection('posts', ({ data }) => !data.draft);
+const sorted = allPosts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const featured = sorted.filter(p => p.data.featured).slice(0, 3);
+const recent = sorted.filter(p => !p.data.featured).slice(0, 6);
+
+// Get unique categories with counts
+const categories = allPosts.reduce((acc, post) => {
+  const cat = post.data.category;
+  acc[cat] = (acc[cat] || 0) + 1;
+  return acc;
+}, {} as Record<string, number>);
+---
+
+<BaseLayout title="Home" description="Celebrating the culture, food, music, and soul of New Orleans — one story at a time.">
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-pattern"></div>
+    </div>
+    <div class="hero-inner">
+      <p class="hero-eyebrow">New Orleans Stories</p>
+      <h1 class="hero-title">
+        <span class="hero-heart">iHeart</span><span class="hero-nola">NOLA</span>
+      </h1>
+      <p class="hero-tagline">Culture · Food · Music · Soul</p>
+      <p class="hero-desc">
+        Dispatches from one of the world's most extraordinary cities — the food, the music, the neighborhoods, the traditions, the joy of living here.
+      </p>
+      <div class="hero-actions">
+        <a href="/blog" class="btn btn-primary">Read the Blog</a>
+        <a href="/about" class="btn btn-outline">About</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <span>scroll</span>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </div>
+  </section>
+
+  {featured.length > 0 && (
+    <section class="section featured-section">
+      <div class="section-container">
+        <div class="section-head">
+          <h2 class="section-title"><span class="fleur">⚜</span> Featured Stories</h2>
+        </div>
+        <div class="featured-grid">
+          {featured.map((post, i) => (
+            <PostCard post={post} variant={i === 0 ? 'featured' : 'default'} />
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="section recent-section">
+    <div class="section-container">
+      <div class="section-head">
+        <h2 class="section-title"><span class="fleur">⚜</span> Recent Posts</h2>
+        <a href="/blog" class="section-more">View all →</a>
+      </div>
+      <div class="posts-grid">
+        {recent.map(post => <PostCard post={post} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section categories-section">
+    <div class="section-container">
+      <div class="section-head">
+        <h2 class="section-title"><span class="fleur">⚜</span> Browse by Category</h2>
+      </div>
+      <div class="categories-grid">
+        {Object.entries(categories).map(([cat, count]) => {
+          const slug = cat.toLowerCase().replace(/\s+/g, '-').replace(/[&]/g, 'and');
+          return (
+            <a href={`/categories/${slug}`} class="category-card">
+              <span class="category-name">{cat}</span>
+              <span class="category-count">{count} {count === 1 ? 'post' : 'posts'}</span>
+            </a>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta-section">
+    <div class="cta-inner">
+      <span class="cta-fleur" aria-hidden="true">⚜</span>
+      <h2>Laissez les bons temps rouler</h2>
+      <p>Let the good times roll. New Orleans has more stories than we can tell — but we're going to try.</p>
+      <a href="/blog" class="btn btn-primary btn-lg">Explore All Stories</a>
+    </div>
+  </section>
+</BaseLayout>

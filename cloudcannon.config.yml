@@ -1,0 +1,166 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# CloudCannon CMS — iHeart NOLA (Astro)
+# Docs: https://cloudcannon.com/documentation/
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Build ─────────────────────────────────────────────────────────────────────
+build:
+  install_command: npm install
+  build_command: npm run build
+  output: dist
+
+# ── Timezone ──────────────────────────────────────────────────────────────────
+timezone: America/Chicago
+
+# ── Upload paths ──────────────────────────────────────────────────────────────
+paths:
+  uploads: public/images/uploads
+  static: public
+
+# ── Collections ───────────────────────────────────────────────────────────────
+collections_config:
+  posts:
+    path: src/content/posts
+    output: true
+    url: /posts/[slug]/
+    parser: frontmatter
+
+    name: Blog Posts
+    singular_name: Blog Post
+    icon: notes
+    description: >-
+      Articles about New Orleans culture, food, music, and soul.
+      Filename becomes the URL slug — use kebab-case (e.g. 2026-01-15-my-post).
+
+    # ── Creating new posts ──────────────────────────────────────────────────
+    add_options:
+      - name: Add Blog Post
+        schema: default
+        editor: content
+
+    schemas:
+      default:
+        path: .cloudcannon/schemas/post.md
+        name: Blog Post
+
+    # ── WYSIWYG editor toolbar ──────────────────────────────────────────────
+    _editables:
+      content:
+        bold: true
+        italic: true
+        underline: true
+        strike: true
+        link: true
+        image: true
+        blockquote: true
+        bulletedlist: true
+        numberedlist: true
+        table: true
+        horizontalrule: true
+        code: true
+        undo: true
+        redo: true
+        removeformat: true
+        copyformatting: true
+        format:
+          - p
+          - h2
+          - h3
+          - h4
+
+    # ── Frontmatter input types ─────────────────────────────────────────────
+    _inputs:
+      title:
+        type: text
+        label: Title
+        comment: The main headline for this post.
+
+      description:
+        type: textarea
+        label: Description / Excerpt
+        comment: Shown on listings and used for SEO meta description.
+        options:
+          rows: 3
+
+      pubDate:
+        type: date
+        label: Published Date
+
+      updatedDate:
+        type: date
+        label: Updated Date
+        comment: Leave empty if the post has not been updated.
+
+      author:
+        type: text
+        label: Author
+
+      category:
+        type: select
+        label: Category
+        options:
+          values:
+            - Culture
+            - Food & Drink
+            - Music
+            - Neighborhoods
+            - Living Here
+            - People
+            - Events
+            - Travel
+            - Shopping
+            - Arts
+            - Uncategorized
+
+      tags:
+        type: array
+        label: Tags
+        comment: Press Enter to add a tag.
+
+      featured:
+        type: checkbox
+        label: Featured Post
+        comment: Featured posts appear in the homepage hero section.
+
+      draft:
+        type: checkbox
+        label: Draft
+        comment: Drafts are hidden from the published site.
+
+      image:
+        type: object
+        label: Featured Image
+
+      "image.url":
+        type: image
+        label: Image URL
+        comment: Upload or paste a URL for the featured image.
+        options:
+          width: 1200
+          height: 630
+          resize_style: contain
+          mime_type: image/jpeg
+
+      "image.alt":
+        type: text
+        label: Image Alt Text
+        comment: Describe the image for screen readers and SEO.
+
+# ── Global data ───────────────────────────────────────────────────────────────
+_select_data:
+  categories:
+    - Culture
+    - Food & Drink
+    - Music
+    - Neighborhoods
+    - Living Here
+    - People
+    - Events
+    - Travel
+    - Shopping
+    - Arts
+    - Uncategorized
+
+# ── Editor defaults ───────────────────────────────────────────────────────────
+editor:
+  default_path: /blog

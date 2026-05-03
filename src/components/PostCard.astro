@@ -1,0 +1,42 @@
+---
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  post: CollectionEntry<'posts'>;
+  variant?: 'default' | 'featured' | 'compact';
+}
+
+const { post, variant = 'default' } = Astro.props;
+const { title, description, pubDate, category, tags, image, featured } = post.data;
+
+const slug = post.slug;
+const formattedDate = pubDate.toLocaleDateString('en-US', {
+  year: 'numeric', month: 'short', day: 'numeric'
+});
+const categorySlug = category.toLowerCase().replace(/\s+/g, '-').replace(/[&]/g, 'and');
+---
+
+<article class={`post-card post-card--${variant}${featured ? ' post-card--featured' : ''}`}>
+  {image && (
+    <a href={`/posts/${slug}`} class="post-card-image-link" tabindex="-1" aria-hidden="true">
+      <div class="post-card-image">
+        <img src={image.url} alt={image.alt} loading="lazy" />
+      </div>
+    </a>
+  )}
+  <div class="post-card-body">
+    <a href={`/categories/${categorySlug}`} class="post-card-category">{category}</a>
+    <h2 class="post-card-title">
+      <a href={`/posts/${slug}`}>{title}</a>
+    </h2>
+    {variant !== 'compact' && (
+      <p class="post-card-desc">{description}</p>
+    )}
+    <div class="post-card-meta">
+      <time datetime={pubDate.toISOString()}>{formattedDate}</time>
+      {tags.slice(0, 3).map(tag => (
+        <a href={`/tags/${tag}`} class="tag tag--sm">#{tag}</a>
+      ))}
+    </div>
+  </div>
+</article>

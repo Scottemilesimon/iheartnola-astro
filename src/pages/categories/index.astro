@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const allPosts = await getCollection('posts', ({ data }) => !data.draft);
+
+const categories = allPosts.reduce((acc, post) => {
+  const cat = post.data.category;
+  if (!acc[cat]) acc[cat] = [];
+  acc[cat].push(post);
+  return acc;
+}, {} as Record<string, typeof allPosts>);
+
+const sortedCategories = Object.entries(categories)
+  .sort(([, a], [, b]) => b.length - a.length);
+---
+
+<BaseLayout title="Categories" description="Browse all categories on iHeart NOLA">
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <p class="page-eyebrow">Browse</p>
+      <h1>Categories</h1>
+      <p>Find stories by category — food, music, culture, neighborhoods, and more.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-container">
+      <div class="categories-list">
+        {sortedCategories.map(([cat, posts]) => {
+          const slug = cat.toLowerCase().replace(/\s+/g, '-').replace(/[&]/g, 'and');
+          const latest = posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())[0];
+          return (
+            <a href={`/categories/${slug}`} class="category-item">
+              <div class="category-item-body">
+                <h2 class="category-item-name">{cat}</h2>
+                <p class="category-item-preview">{latest.data.description.slice(0, 100)}…</p>
+              </div>
+              <div class="category-item-meta">
+                <span class="category-item-count">{posts.length}</span>
+                <span class="category-item-label">{posts.length === 1 ? 'post' : 'posts'}</span>
+                <svg class="category-item-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+              </div>
+            </a>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

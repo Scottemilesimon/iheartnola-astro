@@ -1,0 +1,10 @@
+---
+title: "SPOON at The Civic"
+description: "We''ve been huge fans of Austin''s own Spoon&nbsp;for quite some time now. 'Gimme Fiction' was their gateway album for most, but it''s their stellar 'Girls Can Tell' real"
+pubDate: "2014-05-14"
+author: "iHeartnola"
+category: "Uncategorized"
+tags: []
+featured: false
+---
+We've been huge fans of Austin's own [Spoon](http://www.spoontheband.com/) for quite some time now. "Gimme Fiction" was their gateway album for most, but it's their stellar "Girls Can Tell" real We've been huge fans of Austin's own **[Spoon](http://www.spoontheband.com/)** for quite some time now. "Gimme Fiction" was their gateway album for most, but it's their stellar "Girls Can Tell" really threw us over the edge. Just this week, we got the chance to catch them at The Civic Theatre downtown and were super impressed. Below are some pics we captured from their show. Look out for new tunes coming from Spoon very soon. P.S., at the end of the post there's a sneak peak video that the band posted not too long ago. Check it out y'all. ![](https://substack-post-media.s3.amazonaws.com/public/images/59ba4566-1ecd-4bd6-bbb0-cddfc491ffe7_550x550.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/a9c8920b-2783-4d00-87b1-8c34d9af2ea3_550x733.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/9a9f2bf3-26ab-4888-b182-64679b3718a4_550x825.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/8ccfd732-7406-4bcb-ae14-c71a4a9dbb1a_550x413.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/37da34b4-335c-4330-83f2-3cc40ded1eba_550x309.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/cb574c8d-3219-4ac7-97d8-7e98423d62bc_550x733.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/ffdd59b4-0463-4c6b-a052-b0a83f07a00d_550x413.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/96e068ba-fa38-49d2-bece-e92812bd5da8_550x733.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/9ca11e69-7e55-4b5e-8281-fb87067459cc_550x367.jpeg)
